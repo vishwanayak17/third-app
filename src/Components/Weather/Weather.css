@@ -1,0 +1,110 @@
+/* 🌤 App Background */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff; /* White background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 📦 Weather Box */
+.weather {
+  width: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* 🔍 Search Bar Section */
+.search-bar {
+  background: linear-gradient(135deg, #3b82f6, #2563eb, #1d4ed8); /* Blue gradient */
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  background: transparent;
+  border: none;
+  color: black;
+  font-size: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 20px;
+}
+.search-bar button:hover{
+    background-color: black;
+    color: white;
+}
+
+/* 🌤 Weather Info */
+.weather-info {
+  background-color: #1e3a8a; /* Deep blue box background */
+  color: white;
+  padding: 25px 15px;
+}
+
+.weather-info h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.weather-info h3 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.weather-info p {
+  margin: 5px 0;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+/* 🌤 Weather Icon */
+.weather-info svg {
+  font-size: 50px;
+  margin: 10px 0;
+  color: yellow;
+}
+
+/* 💧 Extra Info */
+.extra-info {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.extra-info p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 400px) {
+  .weather {
+    width: 90%;
+  }
+
+  .weather-info h3 {
+    font-size: 32px;
+  }
+}
